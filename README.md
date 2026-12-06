@@ -41,6 +41,8 @@ SynapseHSG separates evidence preparation from query-time reasoning:
 
 <p align="center"><em>Overview of offline hyper-semantic graph construction and online query-anchored grounding.</em></p>
 
+View or download the [original architecture figure (PDF)](figures/synapsehsg_architecture.pdf).
+
 ## Main Results
 
 The published evaluation on MM-ConfQA reports the following test-set results. Overall accuracy is measured across answerable and unanswerable questions; answerable accuracy and refusal accuracy are reported separately.
