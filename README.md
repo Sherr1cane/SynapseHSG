@@ -35,7 +35,11 @@ SynapseHSG separates evidence preparation from query-time reasoning:
 3. **One-shot query-anchored grounding** retrieves candidate anchors across modalities, reranks them under the constraints, and expands selected anchors through the graph topology to obtain a supporting subgraph.
 4. **Subgraph linearization and answer generation** serializes the selected evidence and relations as a compact context for a frozen LLM.
 
-The repository does not currently contain the official architecture figure. Figure PDFs were supplied separately, but this README-only change cannot add those image assets to the repository; no local-machine image path is embedded here.
+<p align="center">
+  <img src="figures/synapsehsg_architecture.png" alt="SynapseHSG architecture: offline M2HSG construction, semantic query decomposition, one-shot topological grounding, and frozen-LLM generation" width="900">
+</p>
+
+<p align="center"><em>Overview of offline hyper-semantic graph construction and online query-anchored grounding.</em></p>
 
 ## Main Results
 
